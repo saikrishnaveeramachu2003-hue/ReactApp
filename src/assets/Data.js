@@ -122,5 +122,14 @@ export const movies = [
         genre: "Action",
         rating: 7.7,
         image: "https://i0.wp.com/www.socialnews.xyz/wp-content/uploads/2023/08/02/Chiranjeevi-s-Bhola-Shankar-Movie-HD-Posters-4.jpg?quality=80&zoom=1&ssl=1"
+    },
+    {
+         
+        id: 13,
+        name: "Bhola Shankar",
+        genre:"Action",
+        rating: 7.7,
+        image: "https://i0.wp.com/www.socialnews.xyz/wp-content/uploads/2023/08/02/Chiranjeevi-s-Bhola-Shankar-Movie-HD-Posters-4.jpg?quality=80&zoom=1&ssl=1"
+    
     }
 ];
